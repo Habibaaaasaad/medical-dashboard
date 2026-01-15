@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Medical Dashboard</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="d-flex">
+
+    <!-- Sidebar -->
+    <nav id="sidebar" class="p-3">
+      <h2 class="mb-4">SMRAI</h2>
+      <ul class="nav flex-column">
+        <li class="nav-item"><a class="nav-link active" href="#">Dashboard</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Patients</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Appointments</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Medical Records</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Reports</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Settings</a></li>
+      </ul>
+    </nav>
+
+    <!-- Main -->
+    <div class="flex-grow-1 p-4">
+
+      <!-- Header -->
+      <div class="d-flex justify-content-between align-items-center mb-4">
+        <input type="text" class="form-control w-25" placeholder="Search...">
+
+        <div class="d-flex align-items-center gap-3">
+          <img src="images/doctor.jpeg" alt="Doctor" class="rounded-circle" width="40" height="40">
+          <strong id="greeting">Good Morning, Dr. Ahmed</strong>
+          <button class="btn btn-outline-primary position-relative">
+            <i class="bi bi-bell-fill"></i>
+            <span class="badge bg-danger position-absolute top-0 start-100 translate-middle">4</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Cards -->
+      <div class="row mb-4">
+        <div class="col-md-4">
+          <div class="card stat-card">
+            <img src="images/patients.jpeg" alt="">
+            <h6>Total Patients</h6>
+            <h2 data-number="120">0</h2>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card stat-card">
+            <img src="images/4.jpeg" alt="">
+            <h6>Next Appointments</h6>
+            <h2 data-number="18">0</h2>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card stat-card">
+            <img src="images/6.jpeg" alt="">
+            <h6>Reminders</h6>
+            <h2 data-number="5">0</h2>
+          </div>
+        </div>
+      </div>
+
+      <!-- Widgets -->
+      <div class="row">
+
+        <!-- Reminders -->
+        <div class="col-md-8">
+          <div class="card">
+            <h5>Reminders</h5>
+            <ul id="reminders"></ul>
+          </div>
+        </div>
+
+        <!-- Right side -->
+        <div class="col-md-4">
+
+          <!-- Quick Links -->
+          <div class="card mb-3">
+            <h5>Quick Links</h5>
+            <button class="btn btn-primary w-100 mb-2">Patients</button>
+            <button class="btn btn-primary w-100 mb-2">Appointments</button>
+            <button class="btn btn-primary w-100">Reports</button>
+          </div>
+
+          <!-- Extra bottom card -->
+          <div class="card info-card">
+            <h6>System Status</h6>
+            <p>All services are running normally.</p>
+            <span class="status-ok">● Online</span>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,102 @@
+:root {
+  --primary: #2563eb;
+  --secondary: #38bdf8;
+  --bg: #f8fafc;
+  --card: #ffffff;
+  --border: #e2e8f0;
+  --muted: #64748b;
+}
+
+body {
+  background: var(--bg);
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* Sidebar */
+#sidebar {
+  width: 220px;
+  flex-shrink: 0;
+  background: linear-gradient(180deg, var(--primary), var(--secondary));
+}
+
+#sidebar h2,
+#sidebar .nav-link {
+  color: #fff;
+}
+
+#sidebar .nav-link {
+  padding: 10px 14px;
+  border-radius: 8px;
+}
+
+#sidebar .nav-link.active,
+#sidebar .nav-link:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* Cards */
+.card {
+  background: var(--card);
+  border-radius: 18px;
+  padding: 24px;
+  border: 1px solid var(--border);
+  margin-bottom: 16px;
+}
+
+/* STAT CARDS FIX */
+.stat-card {
+  text-align: center;
+}
+
+.stat-card img {
+  width: 90px;
+  /* 👈 كبرنا الصورة */
+  height: 90px;
+  display: block;
+  margin: 0 auto 12px auto;
+  /* 👈 في النص */
+}
+
+.stat-card h6 {
+  color: var(--muted);
+}
+
+.stat-card h2 {
+  font-size: 30px;
+  /* 👈 صغرنا الرقم شوية */
+  color: var(--primary);
+  margin-top: 6px;
+}
+
+/* Buttons */
+.btn-primary {
+  background: linear-gradient(90deg, var(--primary), var(--secondary));
+  border: none;
+  border-radius: 12px;
+}
+
+/* Reminders */
+#reminders {
+  list-style: inside;
+  padding: 0;
+}
+
+#reminders li {
+  padding: 8px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+/* Extra bottom card */
+.info-card {
+  text-align: center;
+}
+
+.info-card p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.status-ok {
+  color: green;
+  font-weight: 600;
+}
